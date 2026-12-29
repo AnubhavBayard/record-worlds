@@ -1,0 +1,6 @@
+{
+  "uuid": "record-worlds@local",
+  "name": "Record worlds",
+  "description": "A record in the clock dropdown that grows a little world for every song from YouTube Music",
+  "shell-version": ["42"]
+}
